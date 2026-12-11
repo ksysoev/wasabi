@@ -28,6 +28,6 @@ require (
 
 require (
 	github.com/stretchr/objx v0.5.3 // indirect
-	go.opentelemetry.io/otel/exporters/stdout/stdouttrace v1.47.0
+	go.opentelemetry.io/otel/exporters/stdout/stdouttrace v1.48.0
 	go.opentelemetry.io/otel/sdk v1.48.0
 )
